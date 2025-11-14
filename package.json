@@ -1,0 +1,20 @@
+{
+  "name": "atividade-opcional-maisprati",
+  "version": "1.0.0",
+  "description": "Node.js solutions for 'LlSTA DE TAREFAS 2' (task01.js ... task50.js)",
+  "main": "task01.js",
+  "scripts": {
+    "start": "node task01.js",
+    "task50": "node task50.js",
+    "list": "ls -1 task*.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "keywords": [
+    "exercises",
+    "node",
+    "javascript"
+  ],
+  "license": "MIT"
+}
